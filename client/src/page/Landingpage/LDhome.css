@@ -1,0 +1,27 @@
+.bgimg1 {
+    width: "100%";
+    height: "100%";
+    background-image: url("../../assets/𝘞𝘢𝘭𝘭𝘱𝘢𝘱𝘦𝘳\ 𝘢𝘯𝘪𝘮𝘦\ 𝘢𝘳𝘵\ 𝓐𝓲\ 🍒⃞✦◌˙•ꔛ.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.sah {
+    color: #f01eff;
+}
+@import url("https://fonts.googleapis.com/css2?family=Sriracha&display=swap");
+
+.font-sriracha1 {
+    color: red;
+    font-family: "Sriracha", cursive;
+}
+.kknb {
+    background-image: linear-gradient(
+        35.7deg,
+        rgba(105, 238, 218, 1) 31.2%,
+        rgba(114, 80, 228, 1) 81.4%
+    );
+}
+.cssbt:hover .z{
+    background-color: white;
+}
